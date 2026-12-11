@@ -1,0 +1,242 @@
+ 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Shop</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="scss/style.css">
+</head>
+<body>
+
+    <header class="bg-black py-3">
+        <div class="container">
+            <div class="row align-items-center gy-3">
+
+                <div class="col-12 col-md-3 text-center text-md-start">
+                    <a href="#" class="text-decoration-none">
+                        <h1 class="h3 text-primary fw-bold mb-0">URBAN SHOP</h1>
+                    </a>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <form class="input-group" role="search">
+                        <input type="search" class="form-control" placeholder="Buscar productos..." aria-label="Buscar productos">
+                        <button class="btn btn-primary" type="submit">
+                            <i class="bi bi-search"></i> Buscar
+                        </button>
+                    </form>
+                </div>
+
+                <div class="col-12 col-md-3 text-center text-md-end">
+                    <button class="btn btn-outline-light position-relative" type="button" aria-label="Carrito">
+                        <i class="bi bi-cart3 fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary">2</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <div class="row g-4">
+
+            <aside class="col-12 col-md-3">
+                <div class="card">
+                    <div class="card-header bg-dark text-white">
+                        <h2 class="h5 mb-0">Filtros de búsqueda</h2>
+                    </div>
+
+                    <div class="card-body">
+
+                        <fieldset class="mb-4">
+                            <legend class="h6 fw-bold">Categorías</legend>
+
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat-ropa">
+                                <label class="form-check-label" for="cat-ropa">Ropa</label>
+                            </div>
+
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat-calzado">
+                                <label class="form-check-label" for="cat-calzado">Calzado</label>
+                            </div>
+
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="cat-accesorios">
+                                <label class="form-check-label" for="cat-accesorios">Accesorios</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="cat-tecnologia">
+                                <label class="form-check-label" for="cat-tecnologia">Tecnología</label>
+                            </div>
+                        </fieldset>
+
+                        <hr>
+
+                        <fieldset class="mb-3">
+                            <legend class="h6 fw-bold">Precio</legend>
+
+                            <label for="precio-min" class="form-label">Desde</label>
+                            <input id="precio-min" type="number" class="form-control mb-3" min="0" placeholder="S/ 0">
+
+                            <label for="precio-max" class="form-label">Hasta</label>
+                            <input id="precio-max" type="number" class="form-control" min="0" placeholder="S/ 500">
+                        </fieldset>
+
+                        <button type="button" class="btn btn-primary w-100">Aplicar filtros</button>
+
+                    </div>
+                </div>
+            </aside>
+
+            <section class="col-12 col-md-9">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div>
+                        <h2 class="h3 fw-bold mb-1">Productos disponibles</h2>
+                        
+                    </div>
+                </div>
+
+                <div class="row g-3">
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/polo.png" class="card-img-top" alt="Polo de algodón">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Polo casual</h3>
+                                <p class="card-text">Polo de algodón para usar todos los días.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 60.00</span>
+                                    <span class="precio">S/ 45.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 12 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/zapatillas.jpg" class="card-img-top" alt="Zapatillas urbanas">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Zapatillas urbanas</h3>
+                                <p class="card-text">Cómodas para salir o caminar.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 150.00</span>
+                                    <span class="precio">S/ 120.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 8 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/mochila.png" class="card-img-top" alt="Mochila casual">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Mochila urbana</h3>
+                                <p class="card-text">Ideal para clases o el trabajo.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 110.00</span>
+                                    <span class="precio">S/ 85.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 15 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/reloj.jpg" class="card-img-top" alt="Reloj moderno">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Reloj moderno</h3>
+                                <p class="card-text">Un accesorio sencillo para cualquier ocasión.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 120.00</span>
+                                    <span class="precio">S/ 95.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 6 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/audifonos.png" class="card-img-top" alt="Audífonos">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Audífonos</h3>
+                                <p class="card-text">Para escuchar música y atender llamadas.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 85.00</span>
+                                    <span class="precio">S/ 65.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 10 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="card producto h-100">
+                            <div class="imagen-producto">
+                                <img src="img/gorros.jpg" class="card-img-top" alt="Gorra clásica">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="h5 card-title">Gorra clásica</h3>
+                                <p class="card-text">Cómoda para salir y protegerte del sol.</p>
+                                <p class="mt-auto mb-2">
+                                    <span class="precio-anterior">S/ 50.00</span>
+                                    <span class="precio">S/ 35.00</span>
+                                </p>
+                                <span class="badge text-bg-success align-self-start mb-3">Stock: 20 unidades</span>
+                                <label for="toast-control" class="btn btn-primary w-100">Añadir al carrito</label>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <input type="checkbox" id="toast-control" class="d-none">
+
+    <div class="toast-container">
+        <div class="alert alert-success shadow mb-0" role="status" aria-live="polite">
+            <div class="d-flex align-items-center">
+                <i class="bi bi-check-circle-fill fs-4 me-2"></i>
+                <div class="flex-grow-1">
+                    <strong>Producto agregado</strong>
+                    <p class="mb-0">Se agregó correctamente al carrito.</p>
+                </div>
+                <label for="toast-control" class="btn-close ms-2" aria-label="Cerrar aviso"></label>
+            </div>
+        </div>
+    </div>
+
+
+    
+
+</body>
+</html>

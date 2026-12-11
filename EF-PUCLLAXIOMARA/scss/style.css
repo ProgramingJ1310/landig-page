@@ -1,0 +1,115 @@
+body {
+  background-color: #f4f4f2;
+  color: #242424;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.btn-primary {
+  background-color: #f07836;
+  border-color: #f07836;
+}
+.btn-primary:hover {
+  background-color: rgb(226.125, 91.125, 16.875);
+  border-color: rgb(226.125, 91.125, 16.875);
+}
+.btn-primary:active {
+  animation: pulso 0.3s;
+}
+
+.form-check-input:checked {
+  background-color: #f07836;
+  border-color: #f07836;
+}
+
+.producto {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.producto:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+.producto .imagen-producto {
+  height: 180px;
+  background: linear-gradient(90deg, #e5e5e5 25%, #f5f5f5 50%, #e5e5e5 75%);
+  background-size: 200% 100%;
+  overflow: hidden;
+  animation: brillo 1.5s infinite;
+}
+.producto .imagen-producto img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  animation: aparecer 0.8s ease;
+}
+.producto .card-title {
+  font-weight: 700;
+}
+.producto .precio-anterior {
+  color: #888;
+  text-decoration: line-through;
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+.producto .precio {
+  color: #f07836;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+#toast-control:checked ~ .toast-container {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast-container {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  left: 16px;
+  z-index: 1050;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+.toast-container .alert {
+  max-width: 360px;
+  margin-left: auto;
+  border-left: 4px solid #f07836;
+}
+
+@keyframes pulso {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes brillo {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (min-width: 768px) {
+  .toast-container {
+    left: auto;
+    width: 360px;
+  }
+}/*# sourceMappingURL=style.css.map */
